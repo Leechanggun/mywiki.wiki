@@ -13,9 +13,10 @@ install dependencies<br>
 `npm install -g react-native-cli`<br>
 make project<br>
 `react-native init "project"`<br>
-run code<br>
+run ios code<br>
 `react-native run-ios`<br>
-
+run android code<br>
+`react-native run-android`<br>
 
 
 
