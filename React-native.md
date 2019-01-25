@@ -1,12 +1,13 @@
-React-native 공부하자~!
-1. start React-native with expo<br>
+## React-native 공부하자~!
+
+### start React-native with expo<br>
 `npm install -g expo-cli`<br>
 make project<br>
 `expo init "project"`<br>
 run code<br>
 `npm start` <br>
 
-2. start React-native(mac)<br>
+### start React-native(mac)<br>
 install dependencies<br>
 `brew install node`<br>
 `brew install watchman`<br>
@@ -17,6 +18,13 @@ run ios code<br>
 `react-native run-ios`<br>
 run android code<br>
 `react-native run-android`<br>
+
+### package <br>
+`npm install --save native-base`<br>
+`npm install --save @expo/vector-icons`<br>
+`npm install --save react-navigation`<br>
+
+### Screen 
 
 
 
