@@ -29,18 +29,18 @@ run android code<br>
 ```
 const AppStackNavigator = createStackNavigator({
  Main: {
+  screen: MainScreen
+ }
+})
+const AppStack = createAppContainer(AppStackNavigator);
+export default class App extends Component{
+ render(){
+  return(
+   <AppStack/>
+  );
+ }
+}
 ```
->`screen: MainScreen`<br>
-`}`<br>
-`})`<br>
-`const AppStack = createAppContainer(AppStackNavigator);`<br>
-`export default class App extends Component{`<br>
- `render(){`<br>
-  `return(`<br>
-   `<AppStack/>`<br>
-  `);`<br>
- `}`<br>
-`}`<br>
   
 ### Screen 
 
