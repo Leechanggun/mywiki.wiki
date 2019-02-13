@@ -24,6 +24,21 @@ run android code<br>
 `npm install --save @expo/vector-icons`<br>
 `npm install --save react-navigation`<br>
 
+### add StackNavigator to App (fix version error)
+const AppStackNavigator = createStackNavigator({
+ Main: {
+  screen: MainScreen
+ }
+})
+const AppStack = createAppContainer(AppStackNavigator);
+export default class App extends Component{
+ render(){
+  return(
+   <AppStack/>
+  );
+ }
+}
+     
 ### Screen 
 
 
