@@ -32,7 +32,9 @@ const AppStackNavigator = createStackNavigator({
   screen: MainScreen
  }
 })
+
 const AppStack = createAppContainer(AppStackNavigator);
+
 export default class App extends Component{
  render(){
   return(
