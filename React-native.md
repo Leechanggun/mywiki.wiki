@@ -25,8 +25,9 @@ run android code<br>
 `npm install --save react-navigation`<br>
 
 ### add StackNavigator to App (fix version error)
-const AppStackNavigator = createStackNavigator({
- Main: {
+
+`const AppStackNavigator = createStackNavigator({<br>
+ Main: {<br>
   screen: MainScreen
  }
 })
@@ -37,7 +38,7 @@ export default class App extends Component{
    <AppStack/>
   );
  }
-}
+}`
      
 ### Screen 
 
