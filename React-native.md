@@ -44,6 +44,7 @@ export default class App extends Component{
 ```
 
 ### Unable to find module for DevLoadingView
+fix error<br>
 `Reloads (cmd-R)`<br>
   
 ### Screen 
