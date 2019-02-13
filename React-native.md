@@ -25,7 +25,6 @@ run android code<br>
 `npm install --save react-navigation`<br>
 
 ### add StackNavigator to App (fix version error)
-
 ```
 const AppStackNavigator = createStackNavigator({
  Main: {
@@ -43,6 +42,9 @@ export default class App extends Component{
  }
 }
 ```
+
+### Unable to find module for DevLoadingView
+`Reloads (cmd-R)`<br>
   
 ### Screen 
 
