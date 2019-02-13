@@ -27,19 +27,19 @@ run android code<br>
 ### add StackNavigator to App (fix version error)
 
 `const AppStackNavigator = createStackNavigator({`<br>
->`Main: {
+>`Main: {`<br>
 >`screen: MainScreen`<br>
 `}`<br>
 `})`<br>
-const AppStack = createAppContainer(AppStackNavigator);
-export default class App extends Component{
- render(){
-  return(
-   <AppStack/>
-  );
- }
-}`
-     
+`const AppStack = createAppContainer(AppStackNavigator);`<br>
+`export default class App extends Component{`<br>
+ `render(){`<br>
+  `return(`<br>
+   `<AppStack/>`<br>
+  `);`<br>
+ `}`<br>
+`}`<br>
+  
 ### Screen 
 
 
