@@ -26,8 +26,8 @@ run android code<br>
 
 ### add StackNavigator to App (fix version error)
 
-`const AppStackNavigator = createStackNavigator({<br>
- Main: {<br>
+`const AppStackNavigator = createStackNavigator({`<br>
+ Main: {`<br>
   screen: MainScreen
  }
 })
